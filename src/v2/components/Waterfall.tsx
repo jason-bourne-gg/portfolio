@@ -3,8 +3,9 @@ import { DETACHED_SPANS, YEAR_TICKS, fmtDuration, pct, type Span } from "../trac
 const SERVICE_BAR: Record<string, string> = {
   root: "bg-border-hi",
   education: "bg-muted",
-  browserstack: "bg-accent",
-  sigmoid: "bg-accent-2",
+  harkx: "bg-accent",
+  browserstack: "bg-accent-2",
+  sigmoid: "bg-accent",
   personal: "bg-accent",
 };
 

@@ -264,7 +264,7 @@ export function Contact() {
   return (
     <section id="contact" className="band band-dark">
       <div className="inner">
-        <Heading title="Contact" note="Based in Nagpur, India" />
+        <Heading title="Contact" note="Based in Bengaluru, India" />
 
         <div className="contact-grid">
           <div>
@@ -282,7 +282,6 @@ export function Contact() {
               <a href={contact.linkedin.url} target="_blank" rel="noreferrer">
                 LinkedIn
               </a>
-              <a href={`tel:${contact.phone.e164}`}>{contact.phone.display}</a>
             </div>
           </div>
 

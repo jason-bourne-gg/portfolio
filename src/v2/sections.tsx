@@ -369,7 +369,6 @@ export function ContactSection() {
     { label: "email", value: contact.email, href: `mailto:${contact.email}` },
     { label: "github", value: contact.github.label, href: contact.github.url },
     { label: "linkedin", value: contact.linkedin.label, href: contact.linkedin.url },
-    { label: "phone", value: contact.phone.display, href: `tel:${contact.phone.e164}` },
   ];
 
   return (

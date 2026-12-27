@@ -202,7 +202,7 @@ export default function World({ onRead }: { onRead: () => void }) {
       <header className="world-head">
         <div>
           <p className="world-name">Aniket Charjan</p>
-          <p className="world-role">{me.role}, BrowserStack</p>
+          <p className="world-role">{me.role}, HarkX</p>
         </div>
         <button className="world-toggle" type="button" onClick={onRead}>
           Read as a page

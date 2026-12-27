@@ -18,7 +18,7 @@ export function Rail({ onRide }: { onRide: () => void }) {
           Charjan
         </a>
         <p className="rail-role">
-          {me.role}, building autonomous systems at BrowserStack.
+          {me.role}, building the data and AI behind an AI SOC at HarkX.
         </p>
       </div>
 
