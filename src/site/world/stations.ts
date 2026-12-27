@@ -1,6 +1,6 @@
 /* =====================================================================
    STATIONS — the places on the map, in the order I got to them.
-   School, college, the two employers, a roadside store holding every
+   School, college, the three employers, a roadside store holding every
    side project, the garage of tools, and a way to get in touch.
    ===================================================================== */
 
@@ -123,17 +123,23 @@ export const stations: Station[] = [
     ],
     accent: NAVY,
   },
-  employer("Sigmoid Analytics", [work[1], work[2]], NAVY, {
+  employer("Sigmoid Analytics", [work[2], work[3]], NAVY, {
     width: 7.6,
     height: 8.4,
     floors: 4,
     columns: 4,
   }),
-  employer("BrowserStack", [work[0]], COBALT, {
+  employer("BrowserStack", [work[1]], COBALT, {
     width: 5.4,
     height: 14.5,
     floors: 7,
     columns: 3,
+  }),
+  employer("HarkX", [work[0]], TEAL, {
+    width: 6.4,
+    height: 11.5,
+    floors: 5,
+    columns: 4,
   }),
   {
     id: "store",
@@ -166,7 +172,6 @@ export const stations: Station[] = [
       { label: contact.email, href: `mailto:${contact.email}` },
       { label: "GitHub", href: contact.github.url },
       { label: "LinkedIn", href: contact.linkedin.url },
-      { label: contact.phone.display, href: `tel:${contact.phone.e164}` },
     ],
   },
 ];

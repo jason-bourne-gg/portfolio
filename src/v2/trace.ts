@@ -69,12 +69,14 @@ function parseRange(range: string): { start: number; end: number } {
  * positional so reordering a role's points reorders its child spans.
  */
 const WORK_LABELS: string[][] = [
-  ["agent.authoring_loop", "inference.tiered_routing", "platform.enterprise_surface"],
+  ["exposure.management", "datalake.pipeline", "detection.rules", "intel.matching"],
+  ["agent.authoring_loop", "inference.tiered_routing", "platform.enterprise_surface", "lowcode.agentic_redesign"],
   ["budgeting.digitisation", "budgeting.ml_allocation", "analytics.realtime_kpis"],
   ["adtech.backend", "adtech.ml_recommendations", "pipeline.harmonisation"],
 ];
 
 const SERVICE_BY_ORG: Record<string, string> = {
+  HarkX: "harkx",
   BrowserStack: "browserstack",
   "Sigmoid Analytics": "sigmoid",
 };

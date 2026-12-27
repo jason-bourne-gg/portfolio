@@ -10,7 +10,7 @@ export function About() {
       <div className="grid items-start gap-8 md:grid-cols-[1.6fr_1fr] md:gap-12">
         <Reveal>
           <p className="mb-5 font-display text-[clamp(1.2rem,2.6vw,1.6rem)] font-semibold leading-snug text-text">
-            Experienced AI backend developer with <span className="text-accent">3.5+ years</span>{" "}
+            Experienced AI backend developer with <span className="text-accent">4+ years</span>{" "}
             designing, building, and maintaining robust, scalable server-side systems.
           </p>
           {aboutParagraphs.map((p) => (

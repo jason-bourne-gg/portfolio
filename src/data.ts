@@ -8,8 +8,8 @@ export const profile = {
   last: "CHARJAN",
   fullName: "Aniket Ravindra Charjan",
   role: "AI DEVELOPER",
-  status: "DEPLOYED @ BROWSERSTACK",
-  location: "Nagpur, India",
+  status: "DEPLOYED @ HARKX",
+  location: "Bengaluru, India",
 };
 
 /** Contact — edit once, used everywhere. */
@@ -17,30 +17,29 @@ export const contact = {
   email: "aniketcharjan3@gmail.com",
   linkedin: { url: "https://www.linkedin.com/in/aniket-charjan/", label: "/in/aniket-charjan" },
   github: { url: "https://github.com/jason-bourne-gg", label: "@jason-bourne-gg" },
-  phone: { display: "+91 90212 94482", e164: "+919021294482" },
   oldPortfolio: "https://portfolio-aniket.web.app/",
 };
 
 /** Hero scoreboard. `value` animates from 0 → `value`, then `suffix` appends. */
 export const stats = [
-  { value: 3.5, suffix: "+", label: "YEARS XP" },
+  { value: 4, suffix: "+", label: "YEARS XP" },
   { value: 90, suffix: "%", label: "LATENCY CUT" },
   { value: 370, suffix: "%", label: "REVENUE LIFT" },
   { value: 22, suffix: "", label: "COUNTRIES" },
 ];
 
 export const aboutParagraphs = [
-  "I focus on the hard parts: performance optimization, code quality, and security. Most recently I've gone deep on agentic AI — shipping an autonomous agent at BrowserStack that authors and runs end-to-end browser tests for enterprise web apps, and re-architecting its inference layer to cut latency ~90% while pushing task-success accuracy from 20% to 80%.",
-  "Before that, I built backend platforms at Sigmoid Analytics for some of the world's largest CPG companies — budgeting tools spanning 22 countries, performance-marketing systems, and data pipelines harmonizing 25 disparate sources.",
+  "I focus on the hard parts: performance optimization, code quality, and security. At HarkX I work on the security data lake behind an AI SOC — collecting and normalizing logs, running detections, and keeping billions of events quick to query — and on autonomous threat exposure management (CTEM).",
+  "Before this, at BrowserStack, I went deep on agentic AI: shipping an autonomous agent that authors and runs end-to-end browser tests for enterprise web apps, and re-architecting its inference layer to cut latency ~90% while pushing task-success accuracy from 20% to 80%.",
+  "Earlier, I built backend platforms at Sigmoid Analytics for some of the world's largest CPG companies — budgeting tools spanning 22 countries, performance-marketing systems, and data pipelines harmonizing 25 disparate sources.",
 ];
 
 export const operatorProfile: { label: string; value: string; accent?: boolean }[] = [
-  { label: "ROLE", value: "SWE · AI Products" },
-  { label: "BASE", value: "BrowserStack" },
-  { label: "SPEC", value: "Backend / Agentic AI" },
+  { label: "ROLE", value: "Senior MTS" },
+  { label: "BASE", value: "HarkX", accent: true },
+  { label: "SPEC", value: "Data / Agentic AI" },
   { label: "EDU", value: "IIT Bhubaneswar" },
-  { label: "LOCATION", value: "Nagpur, India" },
-  { label: "STATUS", value: "Available", accent: true },
+  { label: "LOCATION", value: "Bengaluru, India" },
 ];
 
 export type Rarity =
@@ -68,7 +67,7 @@ export const skills: SkillCategory[] = [
     name: "Languages",
     rarity: "classified",
     tier: "CLASSIFIED",
-    items: ["Python", "JavaScript", "TypeScript", "C++"],
+    items: ["Python", "JavaScript", "TypeScript", "Rust", "C++"],
   },
   {
     name: "Backend",
@@ -92,7 +91,7 @@ export const skills: SkillCategory[] = [
     name: "Data / Design",
     rarity: "industrial",
     tier: "INDUSTRIAL",
-    items: ["PostgreSQL", "MySQL", "HLD", "LLD"],
+    items: ["ClickHouse", "PostgreSQL", "MySQL", "HLD", "LLD"],
   },
 ];
 
@@ -106,22 +105,35 @@ export interface Experience {
 
 export const experience: Experience[] = [
   {
+    role: "Senior Member of Technical Staff",
+    org: "HarkX",
+    date: "SEP '26 — PRESENT",
+    points: [
+      "Working on an autonomous threat exposure management (CTEM) system, designed to judge the real risk a threat poses to an organization and respond to it.",
+      "Build the security data lake behind an AI SOC: log collection, normalization, detections, and fast search.",
+      "Added 900+ detection rules, plus parsers, across cloud, identity, endpoint, SaaS and network sources — with tools to backtest rules, trial them silently and tune noisy ones.",
+      "Added threat intelligence matching as events arrive.",
+    ],
+    stack: ["ClickHouse", "Rust", "Python", "Docker", "K8s"],
+  },
+  {
     role: "SWE — AI Products",
     org: "BrowserStack",
-    date: "FEB '25 — PRESENT",
+    date: "FEB '25 — SEP '26",
     points: [
       "Designed and shipped an autonomous AI agent that authors and executes end-to-end browser tests for enterprise web apps — planner-executor loop, Playwright tool-use via MCP, RAG over historical test artifacts, and live step-level observability.",
-      "Re-architected the inference layer from monolithic LLM calls to a tiered LLM → SLM → SDK routing pipeline: median response time cut ~90%, task-success accuracy lifted 20% → 60% → 80%, per-session cost down ~80% ($5 → <$1).",
-      "Built the enterprise integration surface — Salesforce SSO, RBAC, and cross-product hooks into Test Suites, Builds & Automate — plus structured tracing and eval gates that make agent behavior debuggable in production.",
+      "Re-architected the inference layer from monolithic LLM calls to a tiered LLM → SLM → SDK routing pipeline: median response time cut ~90%, task-success accuracy lifted 20% → 60% → 80%, per-session cost down ~80%.",
+      "Built the Salesforce side of it — OAuth flows for different types of accounts, metadata pipelines, predefined test steps, RBAC, and cross-product hooks into Test Suites, Builds & Automate — plus structured tracing and eval gates that make agent behavior debuggable in production.",
+      "Helped redesign the core Low-Code Automation product around AI agents and reach alpha within a month, covering architecture, features, testing and work across teams.",
     ],
     stack: ["Ruby on Rails", "Node.js", "TypeScript", "React", "LLMs/SLMs", "MCP", "BullMQ", "Redis", "MySQL", "Docker", "K8s", "AWS"],
   },
   {
     role: "SDE-1 — Backend",
     org: "Sigmoid Analytics",
-    date: "JAN '24 — JAN '25",
+    date: "JAN '24 — FEB '25",
     points: [
-      "Core member of a three-person backend team digitizing the annual budgeting & auditing process for the world's largest soft-drink seller.",
+      "Core member of a three-person backend team digitizing the annual budgeting & auditing process for a global beverage company.",
       "Built a tool to allocate yearly budgets across ~70 tiers per brand using ML to optimize distribution from prior revenue and sales forecasts — bottlers across 22 countries upload expenses against these tiers.",
       "Delivered real-time analytics on KPIs previously unattainable: expense ageing, rejection rates, approval times, taxonomy adherence, and backdated-entry rates.",
     ],

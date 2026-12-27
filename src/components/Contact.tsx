@@ -16,7 +16,6 @@ const tiles = [
   { label: "EMAIL", value: contact.email, href: `mailto:${contact.email}`, external: false },
   { label: "LINKEDIN", value: contact.linkedin.label, href: contact.linkedin.url, external: true },
   { label: "GITHUB", value: contact.github.label, href: contact.github.url, external: true },
-  { label: "PHONE", value: contact.phone.display, href: `tel:${contact.phone.e164}`, external: false },
 ];
 
 export function Contact() {
@@ -64,7 +63,7 @@ export function Contact() {
             Let's build something worth shipping.
           </h2>
           <p className="mb-8 text-lg text-muted">
-            Open to roles and collaborations in AI / backend engineering.
+            Always happy to talk about data pipelines, security and AI agents.
           </p>
 
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">

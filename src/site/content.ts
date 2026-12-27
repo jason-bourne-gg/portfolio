@@ -7,14 +7,13 @@ export const me = {
   name: "Aniket Charjan",
   fullName: "Aniket Ravindra Charjan",
   role: "Software engineer",
-  place: "Nagpur, India",
+  place: "Bengaluru, India",
 };
 
 export const contact = {
   email: "aniketcharjan3@gmail.com",
   github: { url: "https://github.com/jason-bourne-gg", label: "jason-bourne-gg" },
   linkedin: { url: "https://www.linkedin.com/in/aniket-charjan/", label: "aniket-charjan" },
-  phone: { display: "+91 90212 94482", e164: "+919021294482" },
 };
 
 export const sections = [
@@ -34,27 +33,28 @@ export const headline = [
 ];
 
 export const standfirst =
-  "I'm a software engineer at BrowserStack, where I build an AI agent that writes and runs end-to-end browser tests for enterprise web apps.";
+  "I'm a software engineer at HarkX, where I build the security data lake behind an AI SOC and work on autonomous threat exposure management.";
 
 /** The three proof points, each a measured before → after. */
 export const shifts = [
   { label: "Agent task success", from: "20%", to: "80%" },
-  { label: "Cost per session", from: "$5", to: "under $1" },
+  { label: "Cost per session", from: "100%", to: "about 20%" },
   { label: "Creating an ad order", from: "days", to: "minutes" },
 ];
 
 export const about = {
   standfirst: "Backend systems, and lately the agents that drive them.",
   paragraphs: [
-    "I spend my time on the parts that are hard to fake: latency, correctness, and security. Most recently that has meant agentic AI — shipping an autonomous agent at BrowserStack that authors and runs end-to-end browser tests for enterprise apps, then rebuilding its inference layer so it answers roughly ten times faster and succeeds four times as often.",
-    "Before that I built backend platforms at Sigmoid Analytics for some of the world's largest consumer-goods companies: a budgeting tool used by bottlers in 22 countries, a performance-marketing system that lifted revenue 370%, and a pipeline that folded 25 unrelated data sources into one schema.",
+    "I spend my time on the parts that are hard to fake: latency, correctness, and security. At HarkX that means the security data lake behind an AI SOC — collecting and normalizing logs, running detections, and keeping billions of events quick to query — and autonomous threat exposure management (CTEM).",
+    "Before this I worked on agentic AI at BrowserStack: shipping an autonomous agent that authors and runs end-to-end browser tests for enterprise apps, then rebuilding its inference layer so it answers roughly ten times faster and succeeds four times as often.",
+    "Earlier I built backend platforms at Sigmoid Analytics for some of the world's largest consumer-goods companies: a budgeting tool used by bottlers in 22 countries, a performance-marketing system that lifted revenue 370%, and a pipeline that folded 25 unrelated data sources into one schema.",
   ],
   facts: [
-    { label: "Currently", value: "BrowserStack, AI Products" },
-    { label: "Focus", value: "Backend and agentic AI" },
+    { label: "Currently", value: "HarkX, Senior MTS" },
+    { label: "Focus", value: "Security data and agentic AI" },
     { label: "Studied", value: "IIT Bhubaneswar" },
-    { label: "Based in", value: "Nagpur, India" },
-    { label: "Experience", value: "3.5 years" },
+    { label: "Based in", value: "Bengaluru, India" },
+    { label: "Experience", value: "4+ years" },
     { label: "Open to", value: "New conversations" },
   ],
 };
@@ -69,22 +69,35 @@ export interface Role {
 
 export const work: Role[] = [
   {
+    title: "Senior Member of Technical Staff",
+    org: "HarkX",
+    period: "Sep 2026 — present",
+    points: [
+      "Working on an autonomous threat exposure management (CTEM) system, designed to judge the real risk a threat poses to an organization and respond to it.",
+      "Build the security data lake behind an AI SOC: log collection, normalization, detections and fast search.",
+      "Added 900+ detection rules, plus parsers, across cloud, identity, endpoint, SaaS and network sources, with tools to backtest rules, trial them silently and tune noisy ones.",
+      "Added threat intelligence matching as events arrive.",
+    ],
+    stack: ["ClickHouse", "Rust", "Python", "Docker", "Kubernetes"],
+  },
+  {
     title: "Software engineer, AI Products",
     org: "BrowserStack",
-    period: "Feb 2025 — present",
+    period: "Feb 2025 — Sep 2026",
     points: [
       "Designed and shipped an autonomous agent that writes and runs end-to-end browser tests for enterprise web apps: a planner-executor loop, Playwright tool use over MCP, retrieval across historical test artifacts, and step-level observability while it runs.",
-      "Rebuilt the inference layer from single large-model calls into a tiered pipeline that routes between a large model, a small one, and the SDK directly. Median response time fell about 90%, task success went 20% to 60% to 80%, and cost per session dropped from $5 to under $1.",
-      "Built the enterprise surface around it — Salesforce sign-in, role-based access, and hooks into Test Suites, Builds and Automate — plus the tracing and evaluation gates that make agent behaviour debuggable in production.",
+      "Rebuilt the inference layer from single large-model calls into a tiered pipeline that routes between a large model, a small one, and the SDK directly. Median response time fell about 90%, task success went 20% to 60% to 80%, and cost per session dropped by about 80%.",
+      "Built the Salesforce side of it — OAuth flows for different types of accounts, metadata pipelines, predefined test steps, role-based access, and hooks into Test Suites, Builds and Automate — plus the tracing and evaluation gates that make agent behaviour debuggable in production.",
+      "Helped redesign the core Low-Code Automation product around AI agents and reach alpha within a month, covering architecture, features, testing and work across teams.",
     ],
     stack: ["Ruby on Rails", "Node.js", "TypeScript", "React", "LLMs and SLMs", "MCP", "BullMQ", "Redis", "MySQL", "Docker", "Kubernetes", "AWS"],
   },
   {
     title: "Backend engineer, SDE-1",
     org: "Sigmoid Analytics",
-    period: "Jan 2024 — Jan 2025",
+    period: "Jan 2024 — Feb 2025",
     points: [
-      "One of three backend engineers replacing the annual budgeting and audit process of the world's largest soft-drink company with software.",
+      "One of three backend engineers replacing the annual budgeting and audit process of a global beverage company with software.",
       "Built the allocator that spreads a yearly budget across roughly 70 tiers per brand, using prior revenue and sales forecasts to shape the split. Bottlers in 22 countries file their expenses against those tiers.",
       "Added the reporting the finance team had never had: expense ageing, rejection rates, approval times, taxonomy adherence, and how often entries were backdated.",
     ],
@@ -180,11 +193,11 @@ export const alsoBuilt: Project[] = [
 
 export const toolkit = [
   { group: "AI and machine learning", items: ["Agentic systems", "LLMs", "Small language models", "Retrieval-augmented generation", "Prompt engineering", "Vector databases", "MCP"] },
-  { group: "Languages", items: ["Python", "JavaScript", "TypeScript", "C++"] },
+  { group: "Languages", items: ["Python", "JavaScript", "TypeScript", "Rust", "C++"] },
   { group: "Backend", items: ["Node.js", "FastAPI", "Flask", "Express", "Ruby on Rails", "Django"] },
   { group: "Infrastructure", items: ["Docker", "Kubernetes", "Kafka", "Redis", "BullMQ"] },
   { group: "Cloud", items: ["AWS", "Azure", "Google Cloud"] },
-  { group: "Data and design", items: ["PostgreSQL", "MySQL", "High-level design", "Low-level design"] },
+  { group: "Data and design", items: ["ClickHouse", "PostgreSQL", "MySQL", "High-level design", "Low-level design"] },
 ];
 
 export const education = [

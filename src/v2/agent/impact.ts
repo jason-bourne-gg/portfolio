@@ -29,7 +29,7 @@ export const IMPACT: Metric[] = [
     to: "−90%",
     dir: "down",
     weight: 0.9,
-    source: [0, 1],
+    source: [1, 1],
   },
   {
     id: "accuracy",
@@ -38,16 +38,16 @@ export const IMPACT: Metric[] = [
     to: "80%",
     dir: "up",
     weight: 0.8,
-    source: [0, 1],
+    source: [1, 1],
   },
   {
     id: "cost",
     label: "cost per session",
-    from: "$5",
-    to: "<$1",
+    from: "baseline",
+    to: "−80%",
     dir: "down",
     weight: 0.8,
-    source: [0, 1],
+    source: [1, 1],
   },
   {
     id: "revenue",
@@ -56,7 +56,7 @@ export const IMPACT: Metric[] = [
     to: "+370%",
     dir: "up",
     weight: 1,
-    source: [2, 0],
+    source: [3, 0],
   },
 ];
 
