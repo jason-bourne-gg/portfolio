@@ -1,23 +1,35 @@
 # Aniket Charjan — Portfolio
 
-A CS2-themed personal portfolio, built as a single-page app with a fully
-swappable theme system.
+A 3D stack where every layer is something I've made. Pull one out and it turns
+into its page.
 
 **Live:** https://aniket-charjan.vercel.app
 
-**Stack:** Vite · React 18 · TypeScript · Tailwind CSS · Framer Motion
+**Stack:** Vite · React 18 · TypeScript · three.js
+
+---
+
+## Change the look
+
+Everything about the stack lives in `src/stack/`:
+
+- `config.ts`: light and dark colours, each layer's colour, animation speeds and
+  the default mode (`system`, `light` or `dark`)
+- `layers.ts`: the words, links and order of the layers, and the resume link
+
+The resume is `public/aniket-charjan-resume.pdf`. Replace the file to update it.
 
 ---
 
 ## Versions
 
-The CS2 site is the site — it owns `/`. Two later experiments live on behind
-`/beta` and are not linked from anywhere except the `BETA ↗` button in the
-header. Each version is code-split, so visiting `/` never downloads the others.
+The stack owns `/`. The earlier sites stay reachable at their own addresses, and
+each version is code-split, so visiting `/` never downloads the others.
 
 | Route | What it is |
 | ----- | ---------- |
-| `/` | **v1**, the CS2-themed site described below. This is production. |
+| `/` | **The stack**. This is production. Every layer has its own address, such as `/harkx` or `/road-clash`. |
+| `/classic` | **v1**, the CS2-themed site with swappable themes. |
 | `/beta` | **v3**, a portfolio you ride through: an isometric 3D road at dusk with a stop for every place I've been. Falls back to a plain page for reduced motion. |
 | `/beta/v2` | **v2**, the page that assembles itself as an agent run, every section citing the call that built it. |
 | `/trace` | v2's trace explorer, with deep links at `/span/:id`. |
@@ -31,11 +43,12 @@ others. v3's content lives in `src/site/content.ts`, separate from v1's
 
 ## Develop
 
-Requires Node 20+.
+Requires Node 20+, and Node 22.18+ to run the tests.
 
 ```bash
 npm install
-npm run dev        # dev server → http://localhost:5173
+npm run dev        # dev server → http://localhost:8888
+npm test           # unit tests
 npm run build      # type-check + production bundle → dist/
 npm run preview    # serve the production build
 npm run typecheck  # tsc, no emit
@@ -55,5 +68,5 @@ It's a static SPA — `npm run build` emits `dist/`. Any of these work:
 
 ---
 
-**[Working on it](docs/CONTRIBUTING.md)** — theming, editing content, the contact
+**[Working on the classic site](docs/CONTRIBUTING.md)**: theming, editing content, the contact
 form and the file layout.

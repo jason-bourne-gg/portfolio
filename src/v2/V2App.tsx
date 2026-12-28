@@ -62,7 +62,7 @@ export default function V2App() {
                   trace ↗
                 </a>
                 <a
-                  href="/"
+                  href="/classic"
                   className="border border-border px-2 py-1 uppercase tracking-widest text-muted transition-colors hover:border-accent hover:text-accent"
                 >
                   v1 ↗
